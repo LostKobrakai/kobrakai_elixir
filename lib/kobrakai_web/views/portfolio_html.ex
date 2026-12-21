@@ -50,8 +50,7 @@ defmodule KobrakaiWeb.PortfolioHTML do
         src={"https://iframe.mediadelivery.net/embed/73895/#{@data["bunny"]}?autoplay=false&preload=false"}
         loading="lazy"
         allowfullscreen="true"
-      >
-      </iframe>
+      ></iframe>
     </div>
     """
   end
