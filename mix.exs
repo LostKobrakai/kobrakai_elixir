@@ -34,7 +34,7 @@ defmodule Kobrakai.MixProject do
   # Type `mix help deps` for examples and options.
   defp deps do
     [
-      {:phoenix, "~> 1.7"},
+      {:phoenix, "~> 1.8"},
       {:phoenix_html, "~> 4.1"},
       {:phoenix_live_reload, "~> 1.2", only: :dev},
       {:phoenix_live_view, "~> 1.0"},
@@ -46,14 +46,14 @@ defmodule Kobrakai.MixProject do
        compile: false,
        depth: 1},
       {:floki, ">= 0.30.0", only: :test},
-      {:phoenix_live_dashboard, "~> 0.8.0"},
+      {:phoenix_live_dashboard, "~> 0.9.0"},
       {:bun, "~> 2.0", runtime: Mix.env() == :dev},
       {:finch, "~> 0.13"},
       {:telemetry_metrics, "~> 1.0"},
       {:telemetry_poller, "~> 1.0"},
       {:gettext, "~> 1.0"},
       {:jason, "~> 1.2"},
-      {:nimble_publisher, "~> 1.0"},
+      {:nimble_publisher, "~> 2.0"},
       {:makeup_elixir, ">= 0.0.0"},
       {:makeup_erlang, ">= 0.0.0"},
       {:makeup_html, ">= 0.0.0"},
@@ -72,18 +72,13 @@ defmodule Kobrakai.MixProject do
       {:reverse_proxy_plug, "~> 3.0"},
       {:quantum, "~> 3.0"},
       {:extrace, "~> 0.5"},
-      {:dns_cluster, "~> 0.2.0"},
-      {:req, "~> 0.5.0"},
+      {:dns_cluster, "~> 0.3.0"},
+      {:req, "~> 0.7.0"},
       {:phoenix_bakery, "~> 1.0", runtime: false},
-      {:oidcc_plug, "~> 0.4.0"},
-      # https://github.com/elixir-plug/plug/pull/1302
-      {:plug, "~> 1.19.1",
-       github: "LostKobrakai/plug",
-       ref: "f25ffe856e12e5d4eaf0c6f22504cc538796c398",
-       override: true},
+      {:oidcc_plug, "~> 0.5.0"},
       {:zoneinfo, "~> 0.1.0"},
-      {:localize, "~> 0.25.0"},
-      {:localize_web, "~> 0.5.0"}
+      {:localize, "~> 1.0"},
+      {:localize_web, "~> 1.0"}
     ]
   end
 
